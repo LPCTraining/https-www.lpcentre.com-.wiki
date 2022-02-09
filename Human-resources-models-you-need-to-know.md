@@ -14,22 +14,23 @@ The correlation between the situational factors and stakeholders' interests has 
 
 ### Warwick model:
 It is developed from a Harvard sample. It represents an analytical approach to HRM. Similar to the Harvard sample, five different factors are placed to be emphasized: 
-External context includes political, technical and competitive factors. 
-domestic context relates to structure, leadership, culture, techniques on tasks. 
-Business strategy content: represents the organization's objectives, product market, and overall strategy. 
-Context of human resource management: includes role, definition, organizing, human resource outputs.
-Human resource content includes the flow of human resources, reward systems, employees relations, labour regulations. 
-Warwick model emphasises performance and organization’s growth through attaining equilibrium between the external and domestic context in alignment to the human resources management content and context and factors adapted to changes that may erupt in the organization. 
+* External context includes political, technical and competitive factors. 
+* domestic context relates to structure, leadership, culture, techniques on tasks. 
+* Business strategy content: represents the organization's objectives, product market, and overall strategy. 
+* Context of human resource management: includes role, definition, organizing, human resource outputs.
+* Human resource content includes the flow of human resources, reward systems, employees relations, labour regulations. 
+* Warwick model emphasises performance and organization’s growth through attaining equilibrium between the external and domestic context in alignment to the human resources management content and context and factors adapted to changes that may erupt in the organization. 
 
 ### SP model:
 SP is one of the strategic human resources management models. Obviously, it has five main aspects: Purpose, principles, procedures, individuals, performance. Alignment and equilibrium between these aspects lead to an organization’s success.
 The SP model determines the following:
-The purpose of the organization's vision, vocation, and main objectives.
-Principles are defined as operational protocols in the pursuit of achieving the vision.
-Operations include organizing and allocation of tasks.
-Persons are the vital resource for performance in conformity with specific principles and operations.
-Performance is the outcome that can be gauged by appropriate criteria.
-This model depends on the direct organizational performance of participants to achieve the objectives.
+
+* The purpose of the organization's vision, vocation, and main objectives.
+* Principles are defined as operational protocols in the pursuit of achieving the vision.
+* Operations include organizing and allocation of tasks.
+* Persons are the vital resource for performance in conformity with specific principles and operations.
+* Performance is the outcome that can be gauged by appropriate criteria.
+* This model depends on the direct organizational performance of participants to achieve the objectives.
 
 ### Ulrich model:
 It is a part of creative human resource management. HR functions are divided into four key roles: strategic partner, change agent, managerial expert, principal officer.
