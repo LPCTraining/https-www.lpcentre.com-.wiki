@@ -1,3 +1,4 @@
+![Human resources models](https://blogs.salleurl.edu/sites/default/files/content/nodes/Noticia/image/19127/31935/2.jpg)
 Organizations should create human resources models in order to manage the workforce effectively and efficiently.
 Human resource models contain strict and lenient approaches of principles; one of these principles is emphasized in every HR model.
 
